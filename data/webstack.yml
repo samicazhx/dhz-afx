@@ -33,6 +33,10 @@
       logo:
       url: https://app.pokepay.cc/pages/passport/invitation?r=145892
       description: usdt套现，国内拼多多消费，支付宝消费
+    - title: EasyPay 虚拟卡
+      logo:
+      url: https://easy-pay.site/
+      description: 申请和管理 Visa、Mastercard 虚拟卡，查看余额与交易记录，核对订阅和广告支出。
     - title: IOS (苹果) ID 礼品卡/兑换码
       logo:  images/logos/5eac6d69dc12980944f98.jpg
       url: https://app.xintaifree.com?from=5431/
